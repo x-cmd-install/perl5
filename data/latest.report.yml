@@ -2,26 +2,26 @@ about:
   description: "🐪 The Perl programming language"
   license: NOASSERTION
   homepage: https://dev.perl.org/perl5/
-  head: f3409f8
+  head: 2454657
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:10:59Z
+  collectedAt: 2026-12-02T23:23:40Z
 timeline:
   created: 2013-02-13
-  lastCommit: 2026-11-30
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 2367
+  star: 2368
   watcher: 28
-  fork: 664
+  fork: 666
   release: 0
   contributor: 576
-  pullRequest: 5304
-  issue: 19807
+  pullRequest: 5312
+  issue: 19808
 language:
   Perl: 29590655
   C: 11946329
@@ -40,63 +40,63 @@ language:
 totalBytes: 44709466
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 38
-    openPR: 20
+    mergedPR: 39
+    openPR: 25
     closedIssue: 15
-    openIssue: 21
-    commit: 84
+    openIssue: 22
+    commit: 85
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 121
-    openPR: 28
+    mergedPR: 119
+    openPR: 33
     closedIssue: 40
     openIssue: 37
-    commit: 300
+    commit: 301
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 185
-    openPR: 35
+    mergedPR: 184
+    openPR: 40
     closedIssue: 50
-    openIssue: 55
-    commit: 490
+    openIssue: 56
+    commit: 491
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 388
-    openPR: 52
+    mergedPR: 386
+    openPR: 57
     closedIssue: 116
-    openIssue: 81
-    commit: 1056
+    openIssue: 82
+    commit: 1057
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 680
-    openPR: 75
+    openPR: 80
     closedIssue: 198
-    openIssue: 109
-    commit: 2081
+    openIssue: 110
+    commit: 2082
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 1359
-    openPR: 123
+    mergedPR: 1360
+    openPR: 128
     closedIssue: 432
-    openIssue: 193
-    commit: 4630
+    openIssue: 194
+    commit: 4631
 total:
   release: 0
-  mergedPR: 4183
-  openPR: 178
+  mergedPR: 4184
+  openPR: 183
   closedIssue: 17605
-  openIssue: 2202
-  commit: 85827
+  openIssue: 2203
+  commit: 85828
 ---
 path: /home/runner/.x-repo/github.com/Perl/perl5
-collectedAt: 2026-12-01T18:13:55Z
+collectedAt: 2026-12-02T23:25:35Z
 loc:
   Bitbake:
     code: 509184
