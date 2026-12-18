@@ -14,13 +14,13 @@ x install perl5
 
 ## Code insight
 
-Total: **1,256,013** lines of code across **1900** files in the top 5 languages.
+Total: **1,256,007** lines of code across **1900** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bitbake | 509,241 | 2,826 | 4,892 | 23 |
 | Perl | 456,906 | 92,355 | 84,496 | 1518 |
-| C | 172,561 | 50,861 | 27,212 | 115 |
+| C | 172,555 | 50,862 | 27,208 | 115 |
 | CHeader | 91,524 | 25,953 | 11,132 | 135 |
 | Sh | 15,723 | 4,702 | 2,135 | 109 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,375 · **Forks**: 672 · **Open issues**: 19,838 · **Contributors**: 578
+- **Stars**: 2,376 · **Forks**: 672 · **Open issues**: 19,841 · **Contributors**: 577
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 4234 · **Open PRs**: 246 · **Closed issues**: 17659 · **Open issues**: 2179 · **Commits**: 85953
+- **Releases**: 0 · **Merged PRs**: 4236 · **Open PRs**: 247 · **Closed issues**: 17659 · **Open issues**: 2182 · **Commits**: 85959
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 61 | 94 | 14 | 38 | 151 |
-| last60d | 2026-10-18 | 0 | 121 | 103 | 32 | 45 | 303 |
-| 90d | 2026-09-18 | 0 | 199 | 107 | 59 | 64 | 532 |
-| last180d | 2026-06-20 | 0 | 408 | 127 | 127 | 90 | 1105 |
-| 360d | 2025-12-22 | 0 | 708 | 149 | 201 | 119 | 2086 |
-| last720d | 2024-12-27 | 0 | 1398 | 197 | 444 | 203 | 4726 |
+| 30d | 2026-11-18 | 0 | 61 | 95 | 14 | 41 | 157 |
+| last60d | 2026-10-19 | 0 | 123 | 104 | 31 | 47 | 309 |
+| 90d | 2026-09-19 | 0 | 200 | 108 | 59 | 67 | 538 |
+| last180d | 2026-06-21 | 0 | 409 | 128 | 127 | 93 | 1111 |
+| 360d | 2025-12-23 | 0 | 708 | 150 | 201 | 122 | 2092 |
+| last720d | 2024-12-28 | 0 | 1400 | 198 | 444 | 206 | 4732 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for perl5 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:15:30Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:50Z._
