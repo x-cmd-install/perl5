@@ -14,14 +14,14 @@ x install perl5
 
 ## Code insight
 
-Total: **1,256,007** lines of code across **1900** files in the top 5 languages.
+Total: **1,256,353** lines of code across **1900** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bitbake | 509,241 | 2,826 | 4,892 | 23 |
-| Perl | 456,906 | 92,355 | 84,496 | 1518 |
-| C | 172,555 | 50,862 | 27,208 | 115 |
-| CHeader | 91,524 | 25,953 | 11,132 | 135 |
+| Perl | 457,027 | 92,360 | 84,499 | 1518 |
+| C | 172,759 | 50,898 | 27,238 | 115 |
+| CHeader | 91,545 | 25,953 | 11,134 | 135 |
 | Sh | 15,723 | 4,702 | 2,135 | 109 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,376 · **Forks**: 672 · **Open issues**: 19,841 · **Contributors**: 577
+- **Stars**: 2,377 · **Forks**: 674 · **Open issues**: 19,851 · **Contributors**: 577
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 4236 · **Open PRs**: 247 · **Closed issues**: 17659 · **Open issues**: 2182 · **Commits**: 85959
+- **Releases**: 0 · **Merged PRs**: 4239 · **Open PRs**: 248 · **Closed issues**: 17661 · **Open issues**: 2190 · **Commits**: 85978
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 61 | 95 | 14 | 41 | 157 |
-| last60d | 2026-10-19 | 0 | 123 | 104 | 31 | 47 | 309 |
-| 90d | 2026-09-19 | 0 | 200 | 108 | 59 | 67 | 538 |
-| last180d | 2026-06-21 | 0 | 409 | 128 | 127 | 93 | 1111 |
-| 360d | 2025-12-23 | 0 | 708 | 150 | 201 | 122 | 2092 |
-| last720d | 2024-12-28 | 0 | 1400 | 198 | 444 | 206 | 4732 |
+| 30d | 2026-11-20 | 0 | 61 | 95 | 12 | 43 | 140 |
+| last60d | 2026-10-21 | 0 | 116 | 104 | 31 | 57 | 264 |
+| 90d | 2026-09-21 | 0 | 193 | 109 | 57 | 77 | 515 |
+| last180d | 2026-06-23 | 0 | 408 | 129 | 126 | 103 | 1103 |
+| 360d | 2025-12-25 | 0 | 707 | 151 | 200 | 132 | 2061 |
+| last720d | 2024-12-30 | 0 | 1403 | 199 | 443 | 216 | 4751 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for perl5 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:50Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:04:17Z._
