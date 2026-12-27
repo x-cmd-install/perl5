@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 53 | 92 | 10 | 77 | 154 |
-| last60d | 2026-10-27 | 0 | 105 | 109 | 31 | 96 | 278 |
-| 90d | 2026-09-27 | 0 | 189 | 117 | 55 | 114 | 529 |
-| last180d | 2026-06-29 | 0 | 402 | 134 | 124 | 141 | 1118 |
-| 360d | 2025-12-31 | 0 | 705 | 156 | 198 | 171 | 2076 |
-| last720d | 2025-01-05 | 0 | 1407 | 202 | 440 | 253 | 4772 |
+| 30d | 2026-11-27 | 0 | 51 | 91 | 10 | 77 | 133 |
+| last60d | 2026-10-28 | 0 | 100 | 108 | 29 | 96 | 256 |
+| 90d | 2026-09-28 | 0 | 188 | 117 | 55 | 114 | 486 |
+| last180d | 2026-06-30 | 0 | 402 | 134 | 124 | 141 | 1065 |
+| 360d | 2026-01-01 | 0 | 703 | 156 | 198 | 171 | 1996 |
+| last720d | 2025-01-06 | 0 | 1405 | 202 | 440 | 253 | 4767 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for perl5 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:00:13Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:43:12Z._
