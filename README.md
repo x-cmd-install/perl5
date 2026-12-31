@@ -26,7 +26,7 @@ Total: **1,256,809** lines of code across **1901** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.8 / 10**
+Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,380 · **Forks**: 680 · **Open issues**: 19,959 · **Contributors**: 578
+- **Stars**: 2,380 · **Forks**: 680 · **Open issues**: 19,961 · **Contributors**: 578
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 4246 · **Open PRs**: 268 · **Closed issues**: 17663 · **Open issues**: 2296 · **Commits**: 86018
+- **Releases**: 0 · **Merged PRs**: 4246 · **Open PRs**: 272 · **Closed issues**: 17663 · **Open issues**: 2298 · **Commits**: 86018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 53 | 105 | 10 | 142 | 147 |
-| last60d | 2026-10-31 | 0 | 95 | 122 | 28 | 161 | 270 |
-| 90d | 2026-10-01 | 0 | 179 | 130 | 54 | 178 | 500 |
-| last180d | 2026-07-03 | 0 | 399 | 146 | 120 | 208 | 1085 |
-| 360d | 2026-01-04 | 0 | 701 | 170 | 197 | 238 | 2016 |
-| last720d | 2025-01-09 | 0 | 1402 | 216 | 436 | 319 | 4770 |
+| 30d | 2026-12-01 | 0 | 51 | 109 | 10 | 144 | 147 |
+| last60d | 2026-11-01 | 0 | 93 | 126 | 27 | 163 | 270 |
+| 90d | 2026-10-02 | 0 | 176 | 134 | 53 | 178 | 500 |
+| last180d | 2026-07-04 | 0 | 398 | 150 | 120 | 210 | 1085 |
+| 360d | 2026-01-05 | 0 | 701 | 174 | 197 | 240 | 2016 |
+| last720d | 2025-01-10 | 0 | 1402 | 220 | 436 | 321 | 4763 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for perl5 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:41:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:42:42Z._
