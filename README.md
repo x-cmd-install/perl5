@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,380 · **Forks**: 680 · **Open issues**: 19,961 · **Contributors**: 578
+- **Stars**: 2,381 · **Forks**: 680 · **Open issues**: 19,962 · **Contributors**: 578
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 4246 · **Open PRs**: 272 · **Closed issues**: 17663 · **Open issues**: 2298 · **Commits**: 86018
+- **Releases**: 0 · **Merged PRs**: 4246 · **Open PRs**: 274 · **Closed issues**: 17664 · **Open issues**: 2298 · **Commits**: 86018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 51 | 109 | 10 | 144 | 147 |
-| last60d | 2026-11-01 | 0 | 93 | 126 | 27 | 163 | 270 |
-| 90d | 2026-10-02 | 0 | 176 | 134 | 53 | 178 | 500 |
-| last180d | 2026-07-04 | 0 | 398 | 150 | 120 | 210 | 1085 |
-| 360d | 2026-01-05 | 0 | 701 | 174 | 197 | 240 | 2016 |
-| last720d | 2025-01-10 | 0 | 1402 | 220 | 436 | 321 | 4763 |
+| 30d | 2026-12-02 | 0 | 48 | 109 | 10 | 144 | 147 |
+| last60d | 2026-11-02 | 0 | 93 | 128 | 28 | 163 | 270 |
+| 90d | 2026-10-03 | 0 | 173 | 136 | 54 | 177 | 500 |
+| last180d | 2026-07-05 | 0 | 397 | 152 | 119 | 209 | 1085 |
+| 360d | 2026-01-06 | 0 | 700 | 175 | 197 | 240 | 2016 |
+| last720d | 2025-01-11 | 0 | 1402 | 222 | 436 | 321 | 4763 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for perl5 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:42:42Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:22Z._
